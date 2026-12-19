@@ -3,26 +3,26 @@
   "buyAmountUsd": 100.0,
   "summary": {
     "cashInvested": 68400.0,
-    "dividendsReinvested": 1162.169079,
-    "totalCostBasis": 69562.1691,
-    "currentValue": 64838.7822,
-    "unrealizedPnl": -4723.3869,
-    "returnPct": -0.06790166,
+    "dividendsReinvested": 1237.312684,
+    "totalCostBasis": 69637.3127,
+    "currentValue": 66554.9973,
+    "unrealizedPnl": -3082.3154,
+    "returnPct": -0.04426241,
     "positionCount": 37,
-    "dividendEventCount": 138
+    "dividendEventCount": 142
   },
   "positions": [
     {
       "ticker": "2330.TW",
       "name": "Taiwan Semiconductor",
-      "shares": 12.20829382,
+      "shares": 12.26938543,
       "cashInvested": 800.0,
-      "dividendsReinvested": 114.171041,
-      "totalCostBasis": 914.171,
-      "dca": 74.8811,
-      "currentPrice": 65.3496,
-      "marketValue": 797.807,
-      "dividendsReceived": 114.171041,
+      "dividendsReinvested": 118.096525,
+      "totalCostBasis": 918.0965,
+      "dca": 74.8282,
+      "currentPrice": 64.2557,
+      "marketValue": 788.3779,
+      "dividendsReceived": 118.096525,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-10"
     },
@@ -34,8 +34,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 100.0,
       "dca": 269.16,
-      "currentPrice": 216.81,
-      "marketValue": 80.5506,
+      "currentPrice": 218.53,
+      "marketValue": 81.1896,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-06",
       "lastBuyAsOf": "2026-11-06"
@@ -48,8 +48,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 4200.0,
       "dca": 198.0737,
-      "currentPrice": 204.11,
-      "marketValue": 4327.9943,
+      "currentPrice": 219.67,
+      "marketValue": 4657.932,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-18"
@@ -62,8 +62,8 @@
       "dividendsReinvested": 0.689042,
       "totalCostBasis": 1800.689,
       "dca": 91.3761,
-      "currentPrice": 73.61,
-      "marketValue": 1450.5847,
+      "currentPrice": 77.4,
+      "marketValue": 1525.2718,
       "dividendsReceived": 0.689042,
       "firstBuyAsOf": "2026-09-01",
       "lastBuyAsOf": "2026-12-02"
@@ -76,8 +76,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 100.0,
       "dca": 1590.9,
-      "currentPrice": 1329.46,
-      "marketValue": 83.5665,
+      "currentPrice": 1396.2,
+      "marketValue": 87.7616,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-10-27",
       "lastBuyAsOf": "2026-10-27"
@@ -85,14 +85,14 @@
     {
       "ticker": "ASML.AS",
       "name": "ASML Holding",
-      "shares": 0.12932693,
+      "shares": 0.12950079,
       "cashInvested": 200.0,
-      "dividendsReinvested": 9.854028,
-      "totalCostBasis": 209.854,
-      "dca": 1622.663,
-      "currentPrice": 1316.7221,
-      "marketValue": 170.2876,
-      "dividendsReceived": 9.854028,
+      "dividendsReinvested": 10.100783,
+      "totalCostBasis": 210.1008,
+      "dca": 1622.3899,
+      "currentPrice": 1393.9115,
+      "marketValue": 180.5126,
+      "dividendsReceived": 10.100783,
       "firstBuyAsOf": "2026-10-22",
       "lastBuyAsOf": "2026-10-26"
     },
@@ -104,8 +104,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 800.0,
       "dca": 6.1037,
-      "currentPrice": 7.226,
-      "marketValue": 947.0981,
+      "currentPrice": 7.2584,
+      "marketValue": 951.3446,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-29",
       "lastBuyAsOf": "2026-10-09"
@@ -118,8 +118,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 100.0,
       "dca": 389.05,
-      "currentPrice": 360.68,
-      "marketValue": 92.7079,
+      "currentPrice": 389.05,
+      "marketValue": 100.0,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-12-18",
       "lastBuyAsOf": "2026-12-18"
@@ -132,8 +132,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 22.7056,
-      "currentPrice": 21.8979,
-      "marketValue": 192.8849,
+      "currentPrice": 22.0814,
+      "marketValue": 194.5014,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-26",
       "lastBuyAsOf": "2026-11-27"
@@ -146,8 +146,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 334.0671,
-      "currentPrice": 307.23,
-      "marketValue": 183.9331,
+      "currentPrice": 322.16,
+      "marketValue": 192.8714,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-10",
       "lastBuyAsOf": "2026-11-11"
@@ -160,8 +160,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 1800.0,
       "dca": 2242.5465,
-      "currentPrice": 1950.3952,
-      "marketValue": 1565.5022,
+      "currentPrice": 1987.6993,
+      "marketValue": 1595.4446,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-05",
       "lastBuyAsOf": "2026-12-16"
@@ -174,8 +174,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 85.674,
-      "currentPrice": 82.8694,
-      "marketValue": 193.4528,
+      "currentPrice": 82.8941,
+      "marketValue": 193.5105,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-06",
       "lastBuyAsOf": "2026-11-20"
@@ -188,8 +188,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 2800.0,
       "dca": 169.273,
-      "currentPrice": 172.2693,
-      "marketValue": 2849.5633,
+      "currentPrice": 170.9929,
+      "marketValue": 2828.4496,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-03",
       "lastBuyAsOf": "2026-10-23"
@@ -202,8 +202,8 @@
       "dividendsReinvested": 4.206468,
       "totalCostBasis": 704.2065,
       "dca": 196.2731,
-      "currentPrice": 162.59,
-      "marketValue": 583.3551,
+      "currentPrice": 166.49,
+      "marketValue": 597.3479,
       "dividendsReceived": 4.206468,
       "firstBuyAsOf": "2026-09-15",
       "lastBuyAsOf": "2026-11-12"
@@ -216,8 +216,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 1000.0,
       "dca": 543.0621,
-      "currentPrice": 530.1828,
-      "marketValue": 976.2838,
+      "currentPrice": 519.2785,
+      "marketValue": 956.2046,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-04",
       "lastBuyAsOf": "2026-12-01"
@@ -230,8 +230,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 158.8033,
-      "currentPrice": 178.2837,
-      "marketValue": 224.534,
+      "currentPrice": 176.0363,
+      "marketValue": 221.7036,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-10-15",
       "lastBuyAsOf": "2026-10-16"
@@ -244,8 +244,8 @@
       "dividendsReinvested": 10.235831,
       "totalCostBasis": 3210.2358,
       "dca": 174.1191,
-      "currentPrice": 167.28,
-      "marketValue": 3084.144,
+      "currentPrice": 168.82,
+      "marketValue": 3112.5371,
       "dividendsReceived": 10.235831,
       "firstBuyAsOf": "2026-10-27",
       "lastBuyAsOf": "2026-12-18"
@@ -258,8 +258,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 300.0,
       "dca": 429.5794,
-      "currentPrice": 407.17,
-      "marketValue": 284.3502,
+      "currentPrice": 410.22,
+      "marketValue": 286.4802,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-25",
       "lastBuyAsOf": "2026-11-27"
@@ -272,8 +272,8 @@
       "dividendsReinvested": 5.160384,
       "totalCostBasis": 5805.1604,
       "dca": 1289.8453,
-      "currentPrice": 1331.11,
-      "marketValue": 5990.8788,
+      "currentPrice": 1325.0,
+      "marketValue": 5963.3798,
       "dividendsReceived": 5.160384,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-18"
@@ -281,14 +281,14 @@
     {
       "ticker": "MC.PA",
       "name": "LVMH",
-      "shares": 17.31702555,
+      "shares": 17.49672647,
       "cashInvested": 6700.0,
-      "dividendsReinvested": 1000.602185,
-      "totalCostBasis": 7700.6022,
-      "dca": 444.6839,
-      "currentPrice": 384.1693,
-      "marketValue": 6652.6689,
-      "dividendsReceived": 1000.602185,
+      "dividendsReinvested": 1071.573551,
+      "totalCostBasis": 7771.5736,
+      "dca": 444.173,
+      "currentPrice": 389.469,
+      "marketValue": 6814.432,
+      "dividendsReceived": 1071.573551,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-18"
     },
@@ -300,8 +300,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 2400.0,
       "dca": 1909.2805,
-      "currentPrice": 1418.38,
-      "marketValue": 1782.9292,
+      "currentPrice": 1445.3199,
+      "marketValue": 1816.7932,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-10-22"
@@ -314,8 +314,8 @@
       "dividendsReinvested": 0.073363,
       "totalCostBasis": 100.0734,
       "dca": 715.575,
-      "currentPrice": 677.91,
-      "marketValue": 94.8059,
+      "currentPrice": 703.8,
+      "marketValue": 98.4266,
       "dividendsReceived": 0.073363,
       "firstBuyAsOf": "2026-09-29",
       "lastBuyAsOf": "2026-12-14"
@@ -328,8 +328,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 6100.0,
       "dca": 47.2114,
-      "currentPrice": 37.3107,
-      "marketValue": 4820.7682,
+      "currentPrice": 37.7075,
+      "marketValue": 4872.0367,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-01",
       "lastBuyAsOf": "2026-12-18"
@@ -342,8 +342,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 1300.0,
       "dca": 1402.7974,
-      "currentPrice": 1382.66,
-      "marketValue": 1281.3383,
+      "currentPrice": 1539.97,
+      "marketValue": 1427.1205,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-30",
       "lastBuyAsOf": "2026-12-18"
@@ -356,8 +356,8 @@
       "dividendsReinvested": 0.35441,
       "totalCostBasis": 3300.3544,
       "dca": 987.1247,
-      "currentPrice": 801.79,
-      "marketValue": 2680.7059,
+      "currentPrice": 859.81,
+      "marketValue": 2874.6902,
       "dividendsReceived": 0.35441,
       "firstBuyAsOf": "2026-09-01",
       "lastBuyAsOf": "2026-10-30"
@@ -370,8 +370,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 500.0,
       "dca": 157.9757,
-      "currentPrice": 149.8429,
-      "marketValue": 474.2595,
+      "currentPrice": 149.1959,
+      "marketValue": 472.2116,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-08-28"
@@ -384,8 +384,8 @@
       "dividendsReinvested": 4.813868,
       "totalCostBasis": 3604.8139,
       "dca": 223.1574,
-      "currentPrice": 123.28,
-      "marketValue": 1991.4264,
+      "currentPrice": 137.77,
+      "marketValue": 2225.4934,
       "dividendsReceived": 4.813868,
       "firstBuyAsOf": "2026-08-25",
       "lastBuyAsOf": "2026-12-02"
@@ -398,8 +398,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 800.0,
       "dca": 387.5656,
-      "currentPrice": 455.27,
-      "marketValue": 939.7531,
+      "currentPrice": 465.99,
+      "marketValue": 961.881,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-16"
@@ -412,8 +412,8 @@
       "dividendsReinvested": 3.75638,
       "totalCostBasis": 503.7564,
       "dca": 145.0546,
-      "currentPrice": 172.78,
-      "marketValue": 600.0432,
+      "currentPrice": 171.9,
+      "marketValue": 596.9871,
       "dividendsReceived": 3.75638,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-10-23"
@@ -426,8 +426,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 4800.0,
       "dca": 185.9234,
-      "currentPrice": 182.96,
-      "marketValue": 4723.4946,
+      "currentPrice": 194.8,
+      "marketValue": 5029.1688,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-01",
       "lastBuyAsOf": "2026-12-18"
@@ -440,8 +440,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 500.0,
       "dca": 91.3496,
-      "currentPrice": 104.8008,
-      "marketValue": 573.6244,
+      "currentPrice": 103.4864,
+      "marketValue": 566.4302,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-08-28"
@@ -454,8 +454,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 45.3313,
-      "currentPrice": 46.8908,
-      "marketValue": 206.8801,
+      "currentPrice": 47.5475,
+      "marketValue": 209.7777,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-10-15",
       "lastBuyAsOf": "2026-10-16"
@@ -468,8 +468,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 400.0,
       "dca": 42.3002,
-      "currentPrice": 41.9,
-      "marketValue": 396.2152,
+      "currentPrice": 43.41,
+      "marketValue": 410.4941,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-12-15",
       "lastBuyAsOf": "2026-12-18"
@@ -482,8 +482,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 800.0,
       "dca": 460.4924,
-      "currentPrice": 451.12,
-      "marketValue": 783.7176,
+      "currentPrice": 474.32,
+      "marketValue": 824.0224,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-03",
       "lastBuyAsOf": "2026-11-17"
@@ -496,8 +496,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 5000.0,
       "dca": 90.1359,
-      "currentPrice": 101.4284,
-      "marketValue": 5626.4184,
+      "currentPrice": 100.5033,
+      "marketValue": 5575.0991,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-01",
       "lastBuyAsOf": "2026-12-11"
@@ -510,8 +510,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 3000.0,
       "dca": 32.7964,
-      "currentPrice": 37.2434,
-      "marketValue": 3406.7829,
+      "currentPrice": 37.4758,
+      "marketValue": 3428.0399,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-10-28",
       "lastBuyAsOf": "2026-12-17"
@@ -524,8 +524,8 @@
       "dividendsReinvested": 8.252079,
       "totalCostBasis": 3908.2521,
       "dca": 80.1599,
-      "currentPrice": 76.37,
-      "marketValue": 3723.4715,
+      "currentPrice": 78.7,
+      "marketValue": 3837.072,
       "dividendsReceived": 8.252079,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-18"
@@ -12039,6 +12039,62 @@
       "side": "buy",
       "reason": "Dividend reinvestment",
       "cashInvestedAfter": 68400.0
+    },
+    {
+      "asOf": "2026-09-16",
+      "ticker": "2330.TW",
+      "name": "Taiwan Semiconductor",
+      "source": "drip",
+      "shares": 0.02173595889926257,
+      "price": 64.25569206476212,
+      "costUsd": 1.3966590817633415,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 68400.0
+    },
+    {
+      "asOf": "2026-12-10",
+      "ticker": "2330.TW",
+      "name": "Taiwan Semiconductor",
+      "source": "drip",
+      "shares": 0.03935565582190154,
+      "price": 64.25569206476212,
+      "costUsd": 2.5288249014988677,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 68400.0
+    },
+    {
+      "asOf": "2026-10-26",
+      "ticker": "ASML.AS",
+      "name": "ASML Holding",
+      "source": "drip",
+      "shares": 0.000173865076890624,
+      "price": 1419.2357990069722,
+      "costUsd": 0.24675554132027344,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 68400.0
+    },
+    {
+      "asOf": "2026-12-01",
+      "ticker": "MC.PA",
+      "name": "LVMH",
+      "source": "drip",
+      "shares": 0.17970092422858785,
+      "price": 394.941575791614,
+      "costUsd": 70.97136618604792,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 68400.0
     }
   ],
   "dividendEvents": [
@@ -12664,6 +12720,15 @@
       "sharesBought": 0.02209995821097271
     },
     {
+      "asOf": "2026-09-16",
+      "ticker": "2330.TW",
+      "amountPerShare": 0.21166583939248323,
+      "sharesHeld": 6.598415151788259,
+      "cash": 1.3966590817633415,
+      "reinvestPrice": 64.25569206476212,
+      "sharesBought": 0.02173595889926257
+    },
+    {
       "asOf": "2026-09-22",
       "ticker": "APH",
       "amountPerShare": 0.125,
@@ -13042,6 +13107,15 @@
       "sharesBought": 0.0001770238232877494
     },
     {
+      "asOf": "2026-10-26",
+      "ticker": "ASML.AS",
+      "amountPerShare": 2.0173622798919677,
+      "sharesHeld": 0.1223159289631843,
+      "cash": 0.24675554132027344,
+      "reinvestPrice": 1419.2357990069722,
+      "sharesBought": 0.000173865076890624
+    },
+    {
       "asOf": "2026-10-30",
       "ticker": "ZTS",
       "amountPerShare": 0.53,
@@ -13204,6 +13278,15 @@
       "sharesBought": 0.18222598359079403
     },
     {
+      "asOf": "2026-12-01",
+      "ticker": "MC.PA",
+      "amountPerShare": 5.9018577337265015,
+      "sharesHeld": 12.025258721584903,
+      "cash": 70.97136618604792,
+      "reinvestPrice": 394.941575791614,
+      "sharesBought": 0.17970092422858785
+    },
+    {
       "asOf": "2026-12-02",
       "ticker": "NVDA",
       "amountPerShare": 0.25,
@@ -13276,6 +13359,15 @@
       "sharesBought": 0.0399419219557464
     },
     {
+      "asOf": "2026-12-10",
+      "ticker": "2330.TW",
+      "amountPerShare": 0.21166583939248323,
+      "sharesHeld": 11.947250953469974,
+      "cash": 2.5288249014988677,
+      "reinvestPrice": 64.25569206476212,
+      "sharesBought": 0.03935565582190154
+    },
+    {
       "asOf": "2026-12-14",
       "ticker": "META",
       "amountPerShare": 0.525,
@@ -13286,6 +13378,6 @@
     }
   ],
   "lastBuyAsOf": "2026-12-18",
-  "lastDividendCheckAsOf": "2026-12-18",
-  "generatedAt": "2026-12-18T01:23:01.842500+00:00"
+  "lastDividendCheckAsOf": "2026-12-19",
+  "generatedAt": "2026-12-19T01:13:08.212244+00:00"
 }
