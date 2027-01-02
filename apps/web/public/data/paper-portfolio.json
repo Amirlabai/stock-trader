@@ -3,26 +3,26 @@
   "buyAmountUsd": 100.0,
   "summary": {
     "cashInvested": 76400.0,
-    "dividendsReinvested": 1937.216425,
-    "totalCostBasis": 78337.2164,
-    "currentValue": 75743.8921,
-    "unrealizedPnl": -2593.3243,
-    "returnPct": -0.03310463,
+    "dividendsReinvested": 2019.313243,
+    "totalCostBasis": 78419.3132,
+    "currentValue": 75730.5227,
+    "unrealizedPnl": -2688.7905,
+    "returnPct": -0.03428735,
     "positionCount": 37,
-    "dividendEventCount": 193
+    "dividendEventCount": 199
   },
   "positions": [
     {
       "ticker": "2330.TW",
       "name": "Taiwan Semiconductor",
-      "shares": 12.81954519,
+      "shares": 12.88062999,
       "cashInvested": 800.0,
-      "dividendsReinvested": 153.645956,
-      "totalCostBasis": 953.646,
-      "dca": 74.39,
+      "dividendsReinvested": 157.617684,
+      "totalCostBasis": 957.6177,
+      "dca": 74.3456,
       "currentPrice": 65.0199,
-      "marketValue": 833.5255,
-      "dividendsReceived": 153.645956,
+      "marketValue": 837.4973,
+      "dividendsReceived": 157.617684,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-10"
     },
@@ -85,28 +85,28 @@
     {
       "ticker": "ASML.AS",
       "name": "ASML Holding",
-      "shares": 0.13111578,
+      "shares": 0.13129401,
       "cashInvested": 200.0,
-      "dividendsReinvested": 12.307158,
-      "totalCostBasis": 212.3072,
-      "dca": 1619.2343,
-      "currentPrice": 1371.9069,
-      "marketValue": 179.8786,
-      "dividendsReceived": 12.307158,
+      "dividendsReinvested": 12.550844,
+      "totalCostBasis": 212.5508,
+      "dca": 1618.8922,
+      "currentPrice": 1367.2441,
+      "marketValue": 179.511,
+      "dividendsReceived": 12.550844,
       "firstBuyAsOf": "2026-10-22",
       "lastBuyAsOf": "2026-10-26"
     },
     {
       "ticker": "AUTO.L",
       "name": "Auto Trader Group",
-      "shares": 132.97146629,
+      "shares": 133.92717718,
       "cashInvested": 800.0,
-      "dividendsReinvested": 13.976518,
-      "totalCostBasis": 813.9765,
-      "dca": 6.1214,
-      "currentPrice": 7.3837,
-      "marketValue": 981.8255,
-      "dividendsReceived": 13.976518,
+      "dividendsReinvested": 20.968192,
+      "totalCostBasis": 820.9682,
+      "dca": 6.13,
+      "currentPrice": 7.3157,
+      "marketValue": 979.7683,
+      "dividendsReceived": 20.968192,
       "firstBuyAsOf": "2026-09-29",
       "lastBuyAsOf": "2026-12-31"
     },
@@ -132,8 +132,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 22.7056,
-      "currentPrice": 20.89,
-      "marketValue": 184.0071,
+      "currentPrice": 20.9433,
+      "marketValue": 184.4772,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-26",
       "lastBuyAsOf": "2026-11-27"
@@ -155,14 +155,14 @@
     {
       "ticker": "CSU.TO",
       "name": "Constellation Software",
-      "shares": 0.80638985,
+      "shares": 0.80680914,
       "cashInvested": 1800.0,
-      "dividendsReinvested": 7.254446,
-      "totalCostBasis": 1807.2544,
-      "dca": 2241.1672,
+      "dividendsReinvested": 8.055773,
+      "totalCostBasis": 1808.0558,
+      "dca": 2240.9956,
       "currentPrice": 1911.1449,
-      "marketValue": 1541.1279,
-      "dividendsReceived": 7.254446,
+      "marketValue": 1541.9292,
+      "dividendsReceived": 8.055773,
       "firstBuyAsOf": "2026-11-05",
       "lastBuyAsOf": "2026-12-18"
     },
@@ -174,8 +174,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 200.0,
       "dca": 85.674,
-      "currentPrice": 82.3014,
-      "marketValue": 192.1268,
+      "currentPrice": 82.2379,
+      "marketValue": 191.9786,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-11-06",
       "lastBuyAsOf": "2026-11-20"
@@ -188,8 +188,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 3300.0,
       "dca": 169.0398,
-      "currentPrice": 167.064,
-      "marketValue": 3261.4285,
+      "currentPrice": 166.2163,
+      "marketValue": 3244.8786,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-03",
       "lastBuyAsOf": "2027-01-01"
@@ -281,14 +281,14 @@
     {
       "ticker": "MC.PA",
       "name": "LVMH",
-      "shares": 20.86557514,
+      "shares": 21.04556948,
       "cashInvested": 7400.0,
-      "dividendsReinvested": 1706.167034,
-      "totalCostBasis": 9106.167,
-      "dca": 436.4206,
-      "currentPrice": 392.8893,
-      "marketValue": 8197.8613,
-      "dividendsReceived": 1706.167034,
+      "dividendsReinvested": 1776.255437,
+      "totalCostBasis": 9176.2554,
+      "dca": 436.0184,
+      "currentPrice": 389.3923,
+      "marketValue": 8194.9818,
+      "dividendsReceived": 1776.255437,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-12-31"
     },
@@ -440,8 +440,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 500.0,
       "dca": 91.3496,
-      "currentPrice": 106.5649,
-      "marketValue": 583.2805,
+      "currentPrice": 106.7981,
+      "marketValue": 584.5566,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-08-22",
       "lastBuyAsOf": "2026-08-28"
@@ -496,8 +496,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 5000.0,
       "dca": 90.1359,
-      "currentPrice": 103.5977,
-      "marketValue": 5746.7542,
+      "currentPrice": 103.6401,
+      "marketValue": 5749.1057,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-09-01",
       "lastBuyAsOf": "2026-12-11"
@@ -510,8 +510,8 @@
       "dividendsReinvested": 0.0,
       "totalCostBasis": 3000.0,
       "dca": 32.7964,
-      "currentPrice": 40.1244,
-      "marketValue": 3670.3175,
+      "currentPrice": 40.1218,
+      "marketValue": 3670.0797,
       "dividendsReceived": 0.0,
       "firstBuyAsOf": "2026-10-28",
       "lastBuyAsOf": "2026-12-17"
@@ -13929,6 +13929,90 @@
       "side": "buy",
       "reason": "Dividend reinvestment",
       "cashInvestedAfter": 76400.0
+    },
+    {
+      "asOf": "2026-09-16",
+      "ticker": "2330.TW",
+      "name": "Taiwan Semiconductor",
+      "source": "drip",
+      "shares": 0.021483215191131614,
+      "price": 65.01989904791117,
+      "costUsd": 1.396836482951929,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 76400.0
+    },
+    {
+      "asOf": "2026-12-10",
+      "ticker": "2330.TW",
+      "name": "Taiwan Semiconductor",
+      "source": "drip",
+      "shares": 0.03960158598126553,
+      "price": 65.01989904791117,
+      "costUsd": 2.574891122639059,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 76400.0
+    },
+    {
+      "asOf": "2026-10-26",
+      "ticker": "ASML.AS",
+      "name": "ASML Holding",
+      "source": "drip",
+      "shares": 0.00017823124721243536,
+      "price": 1367.2441294837918,
+      "costUsd": 0.24368562644177666,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 76400.0
+    },
+    {
+      "asOf": "2026-12-31",
+      "ticker": "AUTO.L",
+      "name": "Auto Trader Group",
+      "source": "drip",
+      "shares": 0.9557108833027966,
+      "price": 7.315679168701172,
+      "costUsd": 6.991674200279267,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 76400.0
+    },
+    {
+      "asOf": "2026-12-18",
+      "ticker": "CSU.TO",
+      "name": "Constellation Software",
+      "source": "drip",
+      "shares": 0.00041929163832560295,
+      "price": 1911.144925927103,
+      "costUsd": 0.8013270870696382,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 76400.0
+    },
+    {
+      "asOf": "2026-12-01",
+      "ticker": "MC.PA",
+      "name": "LVMH",
+      "source": "drip",
+      "shares": 0.1799943414655611,
+      "price": 389.3922578531274,
+      "costUsd": 70.08840302406162,
+      "track": null,
+      "currency": "USD",
+      "side": "buy",
+      "reason": "Dividend reinvestment",
+      "cashInvestedAfter": 76400.0
     }
   ],
   "dividendEvents": [
@@ -14644,6 +14728,15 @@
       "sharesBought": 0.021483215191131614
     },
     {
+      "asOf": "2026-09-16",
+      "ticker": "2330.TW",
+      "amountPerShare": 0.21169272481640802,
+      "sharesHeld": 6.598415151788259,
+      "cash": 1.396836482951929,
+      "reinvestPrice": 65.01989904791117,
+      "sharesBought": 0.021483215191131614
+    },
+    {
       "asOf": "2026-09-22",
       "ticker": "APH",
       "amountPerShare": 0.125,
@@ -15112,6 +15205,15 @@
       "sharesBought": 0.00017823124721243536
     },
     {
+      "asOf": "2026-10-26",
+      "ticker": "ASML.AS",
+      "amountPerShare": 1.992264037132263,
+      "sharesHeld": 0.1223159289631843,
+      "cash": 0.24368562644177666,
+      "reinvestPrice": 1367.2441294837918,
+      "sharesBought": 0.00017823124721243536
+    },
+    {
       "asOf": "2026-10-30",
       "ticker": "ZTS",
       "amountPerShare": 0.53,
@@ -15364,6 +15466,15 @@
       "sharesBought": 0.1799943414655611
     },
     {
+      "asOf": "2026-12-01",
+      "ticker": "MC.PA",
+      "amountPerShare": 5.828432023525238,
+      "sharesHeld": 12.025258721584903,
+      "cash": 70.08840302406162,
+      "reinvestPrice": 389.3922578531274,
+      "sharesBought": 0.1799943414655611
+    },
+    {
       "asOf": "2026-12-02",
       "ticker": "NVDA",
       "amountPerShare": 0.25,
@@ -15526,6 +15637,15 @@
       "sharesBought": 0.03953164061948825
     },
     {
+      "asOf": "2026-12-10",
+      "ticker": "2330.TW",
+      "amountPerShare": 0.21169272481640802,
+      "sharesHeld": 12.16334252805405,
+      "cash": 2.574891122639059,
+      "reinvestPrice": 65.01989904791117,
+      "sharesBought": 0.03960158598126553
+    },
+    {
       "asOf": "2026-12-14",
       "ticker": "META",
       "amountPerShare": 0.525,
@@ -15616,6 +15736,15 @@
       "sharesBought": 0.00041929163832560295
     },
     {
+      "asOf": "2026-12-18",
+      "ticker": "CSU.TO",
+      "amountPerShare": 0.9983407049179077,
+      "sharesHeld": 0.8026589350932358,
+      "cash": 0.8013270870696382,
+      "reinvestPrice": 1911.144925927103,
+      "sharesBought": 0.00041929163832560295
+    },
+    {
       "asOf": "2026-12-21",
       "ticker": "AVGO",
       "amountPerShare": 0.72,
@@ -15662,6 +15791,15 @@
     },
     {
       "asOf": "2026-12-31",
+      "ticker": "AUTO.L",
+      "amountPerShare": 0.05334349393844605,
+      "sharesHeld": 131.06892113866925,
+      "cash": 6.991674200279267,
+      "reinvestPrice": 7.315679168701172,
+      "sharesBought": 0.9557108833027966
+    },
+    {
+      "asOf": "2026-12-31",
       "ticker": "MPWR",
       "amountPerShare": 2.0,
       "sharesHeld": 1.340479448282741,
@@ -15671,6 +15809,6 @@
     }
   ],
   "lastBuyAsOf": "2027-01-01",
-  "lastDividendCheckAsOf": "2027-01-01",
-  "generatedAt": "2027-01-01T02:39:43.447738+00:00"
+  "lastDividendCheckAsOf": "2027-01-02",
+  "generatedAt": "2027-01-02T02:37:41.508129+00:00"
 }
